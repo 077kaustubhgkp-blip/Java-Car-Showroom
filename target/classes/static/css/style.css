@@ -1,0 +1,171 @@
+/* =====================================================================
+   Online Car Showroom (Project ID 48) - custom theme
+   ===================================================================== */
+:root {
+    --navy: #0b1f3a;
+    --navy-2: #13294b;
+    --red: #e63946;
+    --red-dark: #c1121f;
+    --light-bg: #f5f7fa;
+}
+
+body {
+    background: var(--light-bg);
+    color: #2b2d42;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main { flex: 1; }
+
+a { text-decoration: none; }
+
+/* ---------------- Navbar ---------------- */
+.site-navbar {
+    background: linear-gradient(90deg, var(--navy), var(--navy-2));
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+.site-navbar .navbar-brand { color: #fff; letter-spacing: 0.5px; }
+.site-navbar .nav-link { color: rgba(255, 255, 255, 0.82); font-weight: 500; }
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active { color: #fff; }
+
+/* ---------------- Hero ---------------- */
+.hero {
+    background:
+        linear-gradient(115deg, rgba(11, 31, 58, 0.92) 15%, rgba(19, 41, 75, 0.78) 55%, rgba(230, 57, 70, 0.25)),
+        url("../images/hero.jpg") center / cover no-repeat;
+    color: #fff;
+    border-radius: 0 0 26px 26px;
+    box-shadow: 0 6px 24px rgba(11, 31, 58, 0.25);
+}
+.hero .lead { color: rgba(255, 255, 255, 0.88); }
+
+/* ---------------- Stat tiles ---------------- */
+.stat-tile {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.1rem 1.25rem;
+    box-shadow: 0 4px 14px rgba(15, 28, 46, 0.08);
+    border-left: 5px solid var(--red);
+    height: 100%;
+}
+.stat-tile .tile-icon {
+    width: 46px; height: 46px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    background: rgba(230, 57, 70, 0.12);
+    color: var(--red);
+}
+.stat-tile h3 { margin: 0; font-weight: 700; }
+.stat-tile small { color: #6c757d; }
+
+/* ---------------- Car cards ---------------- */
+.car-card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(15, 28, 46, 0.09);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    background: #fff;
+}
+.car-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px rgba(15, 28, 46, 0.16);
+}
+.car-img {
+    height: 210px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+.car-thumb {
+    width: 84px; height: 56px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.price { font-weight: 700; color: var(--navy-2); font-size: 1.05rem; }
+
+/* ---------------- Badges ---------------- */
+.badge-status { font-size: 0.72rem; letter-spacing: 0.4px; padding: 0.42em 0.7em; }
+.badge-available { background: #2a9d8f; color: #fff; }
+.badge-sold { background: #6c757d; color: #fff; }
+.badge-pending { background: #ffb703; color: #212529; }
+.badge-confirmed { background: #457b9d; color: #fff; }
+.badge-delivered { background: #2a9d8f; color: #fff; }
+.badge-cancelled { background: #b23a48; color: #fff; }
+.badge-requested { background: #ffb703; color: #212529; }
+.badge-completed { background: #2a9d8f; color: #fff; }
+
+/* ---------------- Auth pages ---------------- */
+.auth-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(15, 28, 46, 0.12);
+}
+.auth-wrapper { min-height: 60vh; display: flex; align-items: center; justify-content: center; }
+.demo-box {
+    background: #f8f9fb;
+    border: 1px dashed #c9d3e0;
+    border-radius: 10px;
+    padding: 0.65rem 0.9rem;
+    color: #495057;
+}
+.field-error { color: #b02a37; font-size: 0.82rem; display: block; margin-top: 4px; }
+
+/* ---------------- Payment options ---------------- */
+.pay-option {
+    display: flex; align-items: center; gap: 0.5rem;
+    border: 1.5px solid #dee2e6;
+    border-radius: 10px;
+    padding: 0.6rem 0.9rem;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+    font-weight: 500;
+}
+.pay-option:hover { border-color: var(--red); background: #fff5f6; }
+
+/* ---------------- Section headings ---------------- */
+.section-heading { font-weight: 700; color: var(--navy); }
+.section-heading .accent { color: var(--red); }
+
+/* ---------------- Footer ---------------- */
+.site-footer {
+    background: var(--navy);
+    color: rgba(255, 255, 255, 0.78);
+    margin-top: 2.5rem;
+}
+.site-footer h6 { color: #fff; font-weight: 600; }
+.site-footer a { color: rgba(255, 255, 255, 0.72); }
+.site-footer a:hover { color: #fff; }
+
+/* ---------------- Tables (admin) ---------------- */
+.table-clean { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(15, 28, 46, 0.07); }
+.table-clean thead { background: var(--navy-2); color: #fff; }
+.table-clean thead th { border-bottom: none; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.4px; }
+.table-clean td, .table-clean th { vertical-align: middle; }
+
+/* ---------------- Charts ---------------- */
+.chart-box { background: #fff; border-radius: 16px; padding: 1.25rem; box-shadow: 0 4px 14px rgba(15, 28, 46, 0.07); height: 100%; }
+
+/* ---------------- Misc ---------------- */
+.feature-icon {
+    font-size: 2rem;
+    color: var(--red);
+    background: rgba(230, 57, 70, 0.1);
+    width: 64px; height: 64px;
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-danger { background: var(--red); border-color: var(--red); }
+.btn-danger:hover { background: var(--red-dark); border-color: var(--red-dark); }
+.btn-outline-danger { color: var(--red); border-color: var(--red); }
+.btn-outline-danger:hover { background: var(--red); border-color: var(--red); }
+.text-navy { color: var(--navy-2); }
