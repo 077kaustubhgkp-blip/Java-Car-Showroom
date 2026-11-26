@@ -1,0 +1,34 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+</main>
+
+<footer class="site-footer">
+    <div class="container py-4">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h6 class="fw-bold"><i class="bi bi-car-front-fill me-2 text-danger"></i>PrimeMotors</h6>
+                <p class="small mb-0">A modern online car showroom to browse, test drive and buy your dream
+                    car with complete transparency.</p>
+            </div>
+            <div class="col-md-4">
+                <h6 class="fw-bold">Quick Links</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li><a href="${ctx}/cars">Browse Cars</a></li>
+                    <li><a href="${ctx}/login">Login</a></li>
+                    <li><a href="${ctx}/register">Create Account</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h6 class="fw-bold">Academic Project</h6>
+                <p class="small mb-1">AJP Workshop (BCSE0556) &bull; Project ID 48 &bull; V-Sem CSE</p>
+                <p class="small mb-0">Team: Harshul Matia &bull; Kartik Agarwal &bull; Kaustubh Dhar Tiwari</p>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center small mb-0">&copy; 2026 PrimeMotors Online Car Showroom &mdash; Built with
+            Spring Boot, JPA / Hibernate &amp; JSP</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

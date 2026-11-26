@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13294b"/>
+      <stop offset="1" stop-color="#0b1f3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="300" cy="150" r="70" fill="rgba(230,57,70,0.15)"/>
+  <path d="M140 235 q10 -45 60 -52 q30 -38 95 -38 q70 0 100 40 q55 6 65 50 q6 22 -18 22 l-284 0 q-24 0 -18 -22 z"
+        fill="#e63946" opacity="0.92"/>
+  <path d="M215 183 q25 -30 80 -30 q55 0 80 32 q-70 12 -160 -2 z" fill="#dbe9f5" opacity="0.9"/>
+  <circle cx="215" cy="262" r="26" fill="#101820"/>
+  <circle cx="215" cy="262" r="11" fill="#9fb3c8"/>
+  <circle cx="385" cy="262" r="26" fill="#101820"/>
+  <circle cx="385" cy="262" r="11" fill="#9fb3c8"/>
+  <text x="300" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="bold">PrimeMotors</text>
+  <text x="300" y="356" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9fb3c8">Car image unavailable</text>
+</svg>
